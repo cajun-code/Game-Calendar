@@ -96,7 +96,8 @@ const moonPhases = [
 	'Waxing Gibbous',
 ];
 
-const monthNames = ['Hammer', 'Alturiak', 'Ches', 'Tarsakh', 'Mirtul', 'Kythorn', 'Flamerule', 'Eleasias', 'Eleint', 'Marpenoth', 'Uktar', 'Nightal'];
+//const monthNames = ['Hammer', 'Alturiak', 'Ches', 'Tarsakh', 'Mirtul', 'Kythorn', 'Flamerule', 'Eleasias', 'Eleint', 'Marpenoth', 'Uktar', 'Nightal'];
+const monthNames = ['Grimhold', 'Shadowmend', 'Thornrise', 'Mistweave', 'Bloodbud', 'Brightbane', 'Scorchmark', 'Duskfall', 'Ravencall', 'Veilthinn', 'Nighthold'];
 
 class FaerunCalendar {
 	constructor() {
@@ -273,7 +274,7 @@ function setCalendarDefaults() {
 		ord: 1,
 		day: 1,
 		month: 1,
-		year: 1486,
+		year: 1287,
 		hour: 1,
 		minute: 0,
 		weather: 'It is a cool but sunny day',
